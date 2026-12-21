@@ -1,8 +1,7 @@
 
 import { test, expect } from '@playwright/test';
-import { getJSONData } from '../src/utils/read_JSON_utils';
+import users from '../../src/data/users.json';
 
-const users = getJSONData('src/data/users.json');
 
 for (const user of users) {
   console.log(`Running test for ${user.role}`);
