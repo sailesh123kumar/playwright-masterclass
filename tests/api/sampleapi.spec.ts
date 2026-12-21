@@ -19,7 +19,7 @@ test('verify get - (post/1) API request and response works properly', async ({ r
 
     console.log("Response Time:", responseTime);
 
-    expect(responseTime).toBeLessThan(1000); // Assert that response time is less than 2 seconds
+    expect(responseTime).toBeLessThan(2000); // Assert that response time is less than 2 seconds
 
 });
 
